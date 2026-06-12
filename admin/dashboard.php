@@ -132,7 +132,6 @@ $recent = $conn->query("
                     <th>Student ID</th>
                     <th>Position</th>
                     <th>Time</th>
-                    
                 </tr>
             </thead>
             <tbody>
@@ -142,6 +141,7 @@ $recent = $conn->query("
                     <td><?= htmlspecialchars($r['student_id']) ?></td>
                     <td><?= htmlspecialchars($r['position']) ?></td>
                     <td><?= date('d/m/Y H:i', strtotime($r['voted_at'])) ?></td>
+                
                 </tr>
                 <?php endforeach; ?>
             </tbody>
